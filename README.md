@@ -7,6 +7,14 @@
   <img src="https://img.shields.io/badge/Quality_Engineering-30254a?style=flat-square&logo=checkmarx&logoColor=d8c5ff" alt="Quality Engineering"/>
 </div>
 
+<div align="center">
+  <a href="#about-me">About</a> &nbsp; • &nbsp;
+  <a href="#technical-toolkit">Technical toolkit</a> &nbsp; • &nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp; • &nbsp;
+  <a href="#engineering-focus">Engineering focus</a> &nbsp; • &nbsp;
+  <a href="#connect">Connect</a>
+</div>
+
 ## About me
 
 I'm a computer science student and software engineering professional interested in building reliable software and making AI systems more measurable, trustworthy and useful.
@@ -42,20 +50,125 @@ My work spans LLM evaluation, benchmark quality control, automated validation, b
 
 ## Selected projects
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [**AegisOps**](https://github.com/KhadijaAzhar902/AegisOps-DevOps-Monitoring) | Containerized observability, health checks, controlled failure testing and multi-application monitoring with Prometheus and Grafana. |
-| [**ReliefGrid PK**](https://github.com/KhadijaAzhar902/ReliefGrid-PK) | Community incident reporting system built with Java, Spring Boot, Gradle, Docker and GitHub Actions. |
-| [**CampusPing**](https://github.com/KhadijaAzhar902/CampusPing) | Cloud-based LMS monitoring, deadline reminders and automated notifications. |
-| [**NexaDesk AI**](https://github.com/KhadijaAzhar902/NexaDesk-Ai) | AI-assisted lead generation and outreach SaaS MVP. |
-| [**Medical Insurance Cost Prediction**](https://github.com/KhadijaAzhar902/Medical-Insurance-Cost-Prediction) | End-to-end regression workflow with a deployed prediction application. |
+<sub>Explore a project below to see its engineering highlights.</sub>
 
-## GitHub activity
+### VeriAnvil — AI benchmark integrity infrastructure
+
+![In development](https://img.shields.io/badge/IN_DEVELOPMENT-30254a?style=flat-square&logoColor=d8c5ff) ![Private source](https://img.shields.io/badge/SOURCE_PRIVATE-514467?style=flat-square&logoColor=d8c5ff)
+
+An independent quality assurance platform for AI benchmarks, datasets and verifiers. Built around a simple idea: **test the tests, trust the results.**
+
+<details>
+<summary><b>Explore VeriAnvil</b></summary>
+
+<br/>
+
+- Automated benchmark quality checks and structured validation findings.
+- Verifier reliability analysis and reproducible evaluation workflows.
+- A web interface for inspecting evaluation results and quality decisions.
+- Currently a prototype under active development.
+
+**Core stack:** Python · FastAPI · Next.js · PostgreSQL · Docker
+
+*Source code is private.*
+
+</details>
+
+---
+
+### AegisOps — DevOps monitoring & observability
+
+Containerized monitoring for application health, performance and reliability.
+
+<details>
+<summary><b>Explore AegisOps</b></summary>
+
+<br/>
+
+- Centralized Prometheus metrics and Grafana dashboards.
+- HTTP monitoring, resource usage and health checks.
+- Controlled failure simulation and multi-application observability.
+
+**Core stack:** Python · Flask · Docker · Prometheus · Grafana
+
+</details>
+
+[![View source](https://img.shields.io/badge/VIEW_REPOSITORY-30254a?style=flat-square&logo=github&logoColor=d8c5ff)](https://github.com/KhadijaAzhar902/AegisOps-DevOps-Monitoring)
+
+---
+
+### ReliefGrid PK — Community emergency response
+
+A community incident reporting and tracking application with automated delivery and monitoring.
+
+<details>
+<summary><b>Explore ReliefGrid PK</b></summary>
+
+<br/>
+
+- Incident reporting, status tracking and community confirmations.
+- Automated build and test workflows with GitHub Actions.
+- Containerized deployment with application health monitoring.
+
+**Core stack:** Java · Spring Boot · Gradle · Docker · GitHub Actions
+
+</details>
+
+[![View source](https://img.shields.io/badge/VIEW_REPOSITORY-30254a?style=flat-square&logo=github&logoColor=d8c5ff)](https://github.com/KhadijaAzhar902/ReliefGrid-PK)
+
+---
+
+### CampusPing — Intelligent academic automation
+
+Cloud-based LMS monitoring that keeps students informed about deadlines, announcements and new course materials.
+
+<details>
+<summary><b>Explore CampusPing</b></summary>
+
+<br/>
+
+- Automated detection of new and changed deadlines.
+- Notifications for course material and announcements.
+- Cloud-based execution and failure alerts.
+
+**Core stack:** Python · Moodle integration · Cloud automation
+
+</details>
+
+[![View source](https://img.shields.io/badge/VIEW_REPOSITORY-30254a?style=flat-square&logo=github&logoColor=d8c5ff)](https://github.com/KhadijaAzhar902/CampusPing)
+
+## Engineering focus
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KhadijaAzhar902&amp;show_icons=true&amp;hide_border=true&amp;bg_color=151224&amp;title_color=cdb9ff&amp;icon_color=b59af7&amp;text_color=e6def5&amp;rank_icon=github" alt="GitHub statistics" width="48%"/>
-  <img src="https://streak-stats.demolab.com?user=KhadijaAzhar902&amp;hide_border=true&amp;background=151224&amp;ring=b59af7&amp;fire=cdb9ff&amp;currStreakLabel=cdb9ff&amp;sideLabels=e6def5&amp;dates=a99abe&amp;currStreakNum=f8f3ff&amp;sideNums=f8f3ff" alt="Contribution streak" width="48%"/>
+  <img src="./assets/engineering-flow.svg" alt="Engineering workflow: design, validate, evaluate, improve" width="100%"/>
 </div>
+
+<details>
+<summary><b>AI evaluation & benchmark quality</b></summary>
+
+<br/>
+
+LLM behavior analysis, benchmark task design, verifier quality, test coverage and reproducible evaluation.
+
+</details>
+
+<details>
+<summary><b>Software reliability & quality engineering</b></summary>
+
+<br/>
+
+Automated validation, API testing, regression checks, failure analysis and maintainable backend systems.
+
+</details>
+
+<details>
+<summary><b>Cloud infrastructure & developer tooling</b></summary>
+
+<br/>
+
+Containerized environments, CI/CD pipelines, observability and practical workflow automation.
+
+</details>
 
 ## Connect
 
