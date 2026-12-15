@@ -17,13 +17,13 @@
 
 ## About me
 
-I'm a computer science student and software engineering professional interested in building reliable software and making AI systems more measurable, trustworthy and useful.
+I work at the intersection of AI evaluation, software engineering and quality engineering, with a focus on building reliable systems and making AI performance measurable, reproducible and trustworthy.
 
-My work spans LLM evaluation, benchmark quality control, automated validation, backend development and cloud-native engineering. I enjoy turning ambiguous requirements into reproducible tests, practical tools and maintainable systems.
+My experience spans LLM evaluation, benchmark quality control, automated validation, backend development and cloud-native engineering. I approach engineering problems with an emphasis on rigorous testing, maintainable architecture and evidence-driven improvement.
 
-- **AI evaluation:** Benchmark design, task validation, verifier quality and model behavior analysis.
-- **Software engineering:** APIs, backend systems, testing and automation.
-- **Infrastructure:** Containerized environments, CI/CD and observability.
+- **AI evaluation:** Benchmark design, task validation, verifier auditing and model behavior analysis.
+- **Software engineering:** Backend systems, API development, automated testing and regression analysis.
+- **Infrastructure:** Containerized environments, CI/CD pipelines and system observability.
 - **Open to:** Remote opportunities in AI evaluation, software engineering and quality engineering.
 
 ## Technical toolkit
