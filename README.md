@@ -54,7 +54,7 @@ My work spans LLM evaluation, benchmark quality control, automated validation, b
 
 ### VeriAnvil — AI benchmark integrity infrastructure
 
-![In development](https://img.shields.io/badge/IN_DEVELOPMENT-30254a?style=flat-square&logoColor=d8c5ff) ![Private source](https://img.shields.io/badge/SOURCE_PRIVATE-514467?style=flat-square&logoColor=d8c5ff)
+![In development](https://img.shields.io/badge/IN_DEVELOPMENT-30254a?style=flat-square&logoColor=d8c5ff) ![Public repository](https://img.shields.io/badge/PUBLIC_REPOSITORY-514467?style=flat-square&logo=github&logoColor=d8c5ff)
 
 An independent quality assurance platform for AI benchmarks, datasets and verifiers. Built around a simple idea: **test the tests, trust the results.**
 
@@ -70,9 +70,9 @@ An independent quality assurance platform for AI benchmarks, datasets and verifi
 
 **Core stack:** Python · FastAPI · Next.js · PostgreSQL · Docker
 
-*Source code is private.*
-
 </details>
+
+[![View source](https://img.shields.io/badge/VIEW_REPOSITORY-30254a?style=flat-square&logo=github&logoColor=d8c5ff)](https://github.com/KhadijaAzhar902/VeriAnvil)
 
 ---
 
